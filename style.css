@@ -1,0 +1,692 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 239, 224);
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+
+
+
+/* INICIO */
+
+.comeco,
+main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 0 50px 120px;
+}
+
+.info {
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.cargo {
+    font-size: 20px;
+    color: #E3AA56;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    line-height: 1.7;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 120%;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.img-eu {
+    width: 400px;
+    height: 650px;
+    border-radius: 200px;
+    margin-right: 100px;
+    border: #5E3216 outset 2px;
+}
+
+.p-sobre {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.btn-projeto, .btn-sobre {
+    background-color: #E3AA56;
+    border: 2px solid #E3AA56;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 190px;
+    height: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.btn-projeto:hover,
+.btn-sobre:hover {
+    background-color: #ac8141;
+    border-color: #ac8141;
+}
+
+
+/* SOBRE MIM */
+
+main {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+h2 {
+    font-size: 64px;
+    font-weight: 700;
+    text-decoration: underline #E3AA56;
+    margin-right: 100px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    margin-right: 140px;
+}
+
+.sobre-texto {
+    width: 80%;
+    font-size: 20px;
+    color: #464646;
+    background-color: #e2e2e2;
+    border-radius: 8px;
+    padding: 10px;
+    margin-right: 100px;
+}
+
+.p-sobre-mim {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+
+/* CERTIFICADOS */
+
+.certificados {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 150px 0;
+}
+
+h3 {
+    margin-left: 5px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.certificados-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 200px;
+}
+
+.certificado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.certificado img {
+    width: 90%;
+    height: 70%;
+    padding: 15px;
+    background-color: #e2e2e2;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+.p-certificado {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #828282;
+}
+
+
+
+/* TECNOLOGIAS */
+
+.tecnologias {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+    padding: 90px 0;
+}
+
+.tecnologias h3 {
+    width: auto;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.grupo-tecnologias {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.grupo-tecnologias h4 {
+    font-size: 24px;
+    font-weight: normal;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.tecnologias-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 35px;
+}
+
+.tecnologia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.tecnologia img {
+    width: 100%;
+    height: 100px;
+    padding: 15px;
+    background-color: #e2e2e2;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+.tecnologia p {
+    font-size: 17px;
+    color: #828282;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+
+
+
+
+/* ÁREAS DE ATUAÇÃO */
+
+.experiencia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 170px 0;
+}
+
+.experiencia h3 {
+    width: auto;
+    text-align: center;
+    color: #000000;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.experiencia-container {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.experiencia-card {
+    width: 100%;
+    min-height: 120px;
+    background-color: #e2e2e2;
+    border-radius: 20px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.experiencia-card h4 {
+    font-size: 26px;
+    color: #000000;
+}
+
+.experiencia-card p {
+    font-size: 21px;
+    color: #24201E;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+
+
+
+
+
+
+
+/* PROJETOS */
+
+.projetos-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 170px 0 100px 0;
+}
+
+h3 {
+    font-size: 64px;
+    font-weight: 700;
+    text-decoration: underline #E3AA56;
+    font-family: 'Playfair Display', serif;
+}
+
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 50px;
+}
+
+.projeto {
+    width: 520px;
+    min-height: 430px;
+    background-color: #e2e2e2;
+    border-radius: 20px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.projeto-img {
+    width: 100%;
+    height: 180px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+.projeto-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.projeto h4 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.projeto-descricao {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.icons-projeto {
+    display: flex;
+    gap: 10px;
+    font-size: 30px;
+}
+
+.btn-ver-projeto {
+    background-color: #E3AA56;
+    border: 2px solid #E3AA56;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 182px;
+    height: 50px;
+    margin-top: auto;
+    flex-shrink: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.btn-ver-projeto:hover {
+    background-color: #ac8141;
+    border-color: #ac8141;
+}
+
+
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    .comeco {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 80px 35px;
+        gap: 45px;
+    }
+
+    .info {
+        width: 100%;
+        align-items: center;
+        gap: 24px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .sobre {
+        max-width: 600px;
+    }
+
+    .img-eu {
+        width: 300px;
+        height: 300px;
+    }
+
+    .botoes-inicio {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        padding: 90px 35px;
+        gap: 45px;
+    }
+
+    h2 {
+        font-size: 48px;
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .sobre-texto {
+        width: 90%;
+        height: auto;
+    }
+
+    h3 {
+        font-size: 46px;
+        text-align: center;
+    }
+
+    .certificados {
+        padding: 100px 25px;
+        gap: 40px;
+    }
+
+    .certificados-container {
+        grid-template-columns: repeat(0, 1fr);
+        gap: 25px;
+    }
+
+    .certificado {
+        height: 220px;
+    }
+
+    .tecnologias {
+        padding: 100px 25px;
+        gap: 50px;
+    }
+
+    .grupo-tecnologias {
+        width: 95%;
+    }
+
+    .tecnologias-container {
+        grid-template-columns: repeat(0, 1fr);
+        gap: 25px;
+    }
+
+    .experiencia {
+        padding: 100px 25px;
+        gap: 40px;
+    }
+
+    .experiencia-container {
+        width: 90%;
+    }
+
+    .experiencia-card h4 {
+        font-size: 22px;
+    }
+
+    .experiencia-card p {
+        font-size: 17px;
+    }
+
+    .projetos-card {
+        padding: 100px 20px;
+        gap: 40px;
+    }
+
+    .projetos-container {
+        width: 95%;
+        grid-template-columns: repeat(0, 1fr);
+        gap: 25px;
+    }
+
+    .projeto {
+        min-height: 430px;
+        padding: 15px;
+    }
+
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .comeco {
+        padding: 65px 20px;
+        gap: 35px;
+    }
+
+    .info {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .cargo {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .sobre {
+        font-size: 15px;
+    }
+
+    .img-eu {
+        width: 230px;
+        height: 230px;
+    }
+
+    .botoes-inicio {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-projeto, .btn-sobre {
+        width: 190px;
+    }
+
+    main {
+        padding: 70px 20px;
+        gap: 35px;
+    }
+
+    h2 {
+        font-size: 38px;
+    }
+
+    .sobre-texto {
+        width: 90%;
+        padding: 18px;
+        font-size: 15px;
+        margin-left: 100px;
+    }
+
+    h3 {
+        font-size: 34px;
+    }
+
+    .certificados {
+        padding: 75px 20px;
+        gap: 35px;
+    }
+
+    .certificados-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .certificado {
+        width: 100%;
+        max-width: 380px;
+        height: 230px;
+        margin: auto;
+    }
+
+    .tecnologias {
+        padding: 75px 20px;
+        gap: 40px;
+    }
+
+    .grupo-tecnologias {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .grupo-tecnologias h4 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .tecnologias-container {
+        grid-template-columns: repeat(0, 1fr);
+        gap: 22px 15px;
+    }
+
+    .tecnologia img {
+        height: 85px;
+        padding: 12px;
+    }
+
+    .tecnologia p {
+        font-size: 13px;
+    }
+
+    .experiencia {
+        padding: 75px 20px;
+        gap: 35px;
+    }
+
+    .experiencia-container {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .experiencia-card {
+        min-height: 120px;
+        padding: 18px 12px;
+    }
+
+    .experiencia-card h4 {
+        font-size: 18px;
+    }
+
+    .experiencia-card p {
+        font-size: 14px;
+    }
+
+    .projetos-card {
+        padding: 75px 15px;
+        gap: 35px;
+    }
+
+    .projetos-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .projeto {
+        width: 100%;
+        min-height: 420px;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .projeto-img {
+        height: 180px;
+    }
+
+    .projeto h4 {
+        font-size: 19px;
+    }
+
+    .projeto-descricao {
+        font-size: 14px;
+    }
+
+    .btn-ver-projeto {
+        width: 100%;
+        max-width: 200px;
+        height: 45px;
+        align-self: center;
+    }
+
+}
